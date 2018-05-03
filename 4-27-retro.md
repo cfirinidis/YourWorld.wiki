@@ -6,3 +6,7 @@ We need to remember to push to and work on our branches and not push to master. 
 
 For our next sprint we're trying to build on the map feature to get a user location. 
 
+######
+Paring down the app expectation.
+
+We would like to pare down to have a user, login and sign up, and get their location on a map, and to be able to check in to a location for a hobby.  And for that user to see other users in the came location. 
